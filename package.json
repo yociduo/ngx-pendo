@@ -49,7 +49,7 @@
     "@angular/compiler-cli": "~22.1.8",
     "@angular/language-service": "~22.1.8",
     "@commitlint/cli": "^20.1.0",
-    "@commitlint/config-conventional": "^20.0.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@release-it/bumper": "^7.0.6",
     "@release-it/conventional-changelog": "^11.0.1",
     "@schematics/angular": "~22.1.8",
